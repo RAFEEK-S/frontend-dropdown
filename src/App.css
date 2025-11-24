@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.section-dropdown {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  background-color: palegreen;
+  color: black;
+  align-items: center;
+  height: 40px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+.section-droplist .section-firstlist {
+  display: flex;
+  align-items: center;
+}
+
+.section-droplist .section-firstlist li {
+  list-style-type: none;
+  padding: 0 15px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  border-left: 1px solid black;
+}
+
+.section-policy {
+  position: relative;
+}
+
+.section-newlist {
+  position: absolute;
+  left:0;
+  background-color: palegreen;
+}
+
+.section-policy .section-newlist .submenu {
+  padding: 8px 4px;
+  text-transform: capitalize;
+  letter-spacing: 2px;
+  border-bottom: 1px solid lightslategrey;
+}
+
+.icon-bar {
+  display: none;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .section-dropdown {
+    background-color: palegreen;
+    color: black;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .icon-bar {
+    display: block;
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    font-size: 1.5rem;
+  }
+
+  .section-droplist .section-firstlist {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    position: fixed;
+    top: 43px;
+    left: 0;
+    background-color: palegreen;
+  }
+
+  .section-droplist .section-firstlist li {
+    padding: 10px 7px;
+    text-align: center;
+    font-size: 2rem;
+    border-left: none;
+  }
+  .section-droplist .section-firstlist li:hover {
+    text-decoration: underline;
+  }
+
+  .section-policy .section-newlist {
+    position: relative;
+    background-color: palegreen;
+  }
+
+  .section-policy .section-newlist .submenu {
+    padding: 8px 4px;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+  }
+}
